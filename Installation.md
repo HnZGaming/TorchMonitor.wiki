@@ -9,7 +9,7 @@ Torch Monitor makes use of several OSS projects as a framework:
 Our community has cooked up this document as a thorough installation guide:
 https://docs.google.com/document/d/1U4H3BWdPg9kjEfuI8yzML4YEMYNbEAPv1QopeI8Ljsw/edit?usp=sharing
 
-Note there's a chance that this document is partially deprecated/obsolete; official installation guides linked below would be always recommended
+Note there's a chance that this document is partially deprecated/obsolete; official installation guides linked below would be recommended
 
 # InfluxDB + Grafana
 
