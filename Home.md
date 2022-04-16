@@ -15,7 +15,7 @@ Space Engineers is a complicated & poorly optimized piece of software. All the i
 * Profiling of Havok physics
 * and more
 
-Space Engineers is a "competitive" game in a sense that the vanilla game is just a sandbox. It takes trials and errors to differentiate your server from the others. It's essential to have solid data points in order to evaluate your iteration and you need Torch Monitor for that, because the time-series database will allow you to observe and analyze your population's pattern & growth:
+Space Engineers is a "competitive" game in a sense that the vanilla game is just a sandbox. It takes trials and errors to differentiate your server from the others. Solid data points are essential in order to evaluate your iterations and you need Torch Monitor for that, because the time-series database will not lie when you observe and analyze your population's pattern & growth:
 
 * Number of online players (per faction)
 * Total playtime of all players
