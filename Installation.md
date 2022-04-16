@@ -14,7 +14,7 @@ Follow their own official instruction:
 
 # Torch Plugins
 
-[Install Torch Plugins](https://github.com/HnZGaming/TorchMonitor/wiki/Torch-Plugins)
+[Install Torch Plugins](https://github.com/HnZGaming/TorchMonitor/wiki/Installation-(Torch-Plugins))
 
 # Import sample Grafana dashboard
 
