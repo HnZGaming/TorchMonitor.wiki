@@ -7,7 +7,7 @@
 
 # Why you need Torch Monitor
 
-Space Engineers is a complicated & poorly optimized piece of software. All the innocence can ruin everyone's experience by accident. It's critical to monitor the server health all times and you need Torch Monitor for that, because the web-based dashboard will show you exactly what's choking the server every given moment:
+Space Engineers is a complicated & poorly optimized piece of software. All the innocence can ruin everyone's experience and Keen doesn't care. It's critical to monitor the server health all times and you need Torch Monitor for that, because the web-based dashboard will show you exactly what's choking the server every given moment:
 
 * Server ping
 * RAM usage
