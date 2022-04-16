@@ -7,7 +7,7 @@
 
 # Why you need Torch Monitor
 
-Space Engineers is so complicated & poorly optimized that slight misconfiguration and/or a few player's activity can ruin everyone's experience. It's critical to monitor the server health and you need Torch Monitor for that, because the web-based dashboard will show you what's choking the server every given moment:
+Space Engineers is a complicated & poorly optimized piece of software. All the innocence can ruin everyone's experience by accident. It's critical to monitor the server health all times and you need Torch Monitor for that, because the web-based dashboard will show you exactly what's choking the server every given moment:
 
 * Server ping
 * RAM usage
@@ -15,7 +15,7 @@ Space Engineers is so complicated & poorly optimized that slight misconfiguratio
 * Profiling of Havok physics
 * and more
 
-Space Engineers is a "competitive" game because the vanilla game is just a sandbox. To differenciate your server from the others it's essential to iterate your policies on solid data and you need Torch Monitor for that, because the time-series database will allow you to observe and analyze your population's pattern & growth:
+Space Engineers is a "competitive" game in a sense that the vanilla game is just a sandbox. It takes trials and errors to differentiate your server from the others. It's essential to have solid data points in order to evaluate your iteration and you need Torch Monitor for that, because the time-series database will allow you to observe and analyze your population's pattern & growth:
 
 * Number of online players (per faction)
 * Total playtime of all players
