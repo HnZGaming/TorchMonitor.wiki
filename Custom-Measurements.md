@@ -1,3 +1,9 @@
+# Abstract
+
+Torch Monitor plugin is open-sourced and you can add your own measurements if you will.
+
+# Steps
+
 1. Fork this repo 
 2. Run `git submodule update --init`
 3. Implement your own `Intervals.IIntervalListener` and run it in the plugin's main loop.
@@ -27,7 +33,7 @@ void OnGameLoaded()
 
 This will make the plugin invoke your monitor during the game.
 
-### Example Implementation
+# Example Implementation
 
 ```C#
 public void OnInterval(int intervalsSinceStart)
@@ -45,3 +51,7 @@ public void OnInterval(int intervalsSinceStart)
         .Write();
 }
 ```
+
+# Contribution
+
+Your imagination is our community's resource & we're all ears to your ideas. Please feel free to share your thoughts in our Discord & submit PR's if you could.
