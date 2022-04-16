@@ -34,4 +34,4 @@ See [our wiki](https://github.com/HnZGaming/TorchMonitor/wiki) to start installa
 
 # Contribution
 
-Please help us support Torch Monitor users in [our Discord](https://discord.gg/AaqdbWa3AP). Also please feel free to send us issues or PR in this Git repo for features and bug fixes.
+Please help us support our users in [our Discord](https://discord.gg/AaqdbWa3AP) as a community moderator. Also please feel free to send us issues or PR in this Git repo for features and bug fixes.
