@@ -11,3 +11,4 @@
 # Tooltips
 
 * [Custom Measurements](https://github.com/HnZGaming/TorchMonitor/wiki/Custom-Measurements)
+* [Tooltips (Misc)](https://github.com/HnZGaming/TorchMonitor/wiki/Tooltips)
