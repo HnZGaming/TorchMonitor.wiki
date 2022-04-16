@@ -9,8 +9,21 @@ Torch Monitor makes use of several OSS projects as a framework:
 Follow their own official instruction:
 
 * [InfluxDB](https://docs.influxdata.com/influxdb/v2.2/install) -- NOTE install v2.0 or above.
-* [Grafana](https://grafana.com/docs/grafana/latest/installation)
+* [Grafana](https://grafana.com/docs/grafana/latest/installation) -- NOTE Enterprise version is best for 99% cases & it's free.
 * [InfluxDB + Grafana](https://grafana.com/docs/grafana/latest/getting-started/getting-started-influxdb/)
 
 # Torch Plugins
 
+[Install Torch Plugins](https://github.com/HnZGaming/TorchMonitor/wiki/Torch-Plugins)
+
+# Import sample Grafana dashboard
+
+Get JSON models from the sample dashboard linked at #external-link channel on Discord.
+
+# Configure guest access
+
+Grafana allows unauthenticated users to sign in anonymously in a guest organization that you define in the app config. You can set up public dashboards in that organization. Guest users cannot view any dashboards outside the organization.
+
+# Questions & Feedback
+
+In any event feel free to reach out to the community on Discord.
