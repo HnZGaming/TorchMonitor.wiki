@@ -6,7 +6,7 @@ Torch Monitor makes use of several OSS projects as a framework:
 
 # InfluxDB + Grafana
 
-Follow their own official instruction:
+If we ever get a Docker image it'll come here. Otherwise please go ahead and follow the official instruction of each tool:
 
 * [InfluxDB](https://docs.influxdata.com/influxdb/v2.2/install) -- NOTE install v2.0 or above.
 * [Grafana](https://grafana.com/docs/grafana/latest/installation) -- NOTE Enterprise version is best for 99% cases & it's free.
@@ -22,7 +22,7 @@ Get JSON models from the sample dashboard linked at #external-link channel on Di
 
 # Tooltips
 
-See **Tooltips** in the right hand side menu.
+InfluxDB and Grafana are have a rich set of features that we can take advantage of. See **Tooltips** in the right hand side menu.
 
 # Questions & Feedback
 
