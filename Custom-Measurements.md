@@ -54,4 +54,4 @@ public void OnInterval(int intervalsSinceStart)
 
 # Contribution
 
-Your imagination is our community's resource & we're all ears to your ideas. Please feel free to share your thoughts in our Discord & submit PR's if you could.
+Your imagination is our community's best resource & we're all ears to your ideas. Please feel free to share your thoughts in our Discord & submit PR's if you could.
