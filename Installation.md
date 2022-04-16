@@ -4,6 +4,13 @@ Torch Monitor makes use of several OSS projects as a framework:
 
 ![](https://user-images.githubusercontent.com/5270319/163676489-113bf21c-efa8-4354-956c-dd466787170d.png)
 
+# Community Guide
+
+Our community has cooked up this document as a thorough installation guide:
+https://docs.google.com/document/d/1U4H3BWdPg9kjEfuI8yzML4YEMYNbEAPv1QopeI8Ljsw/edit?usp=sharing
+
+Note there's a chance that this document is partially deprecated/obsolete; official installation guides linked below would be always recommended
+
 # InfluxDB + Grafana
 
 If we ever get a Docker image it'll come here. Otherwise please go ahead and follow the official instruction of each tool:
