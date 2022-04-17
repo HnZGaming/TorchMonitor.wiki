@@ -31,7 +31,7 @@ Torch Monitor makes use of several OSS projects as a framework:
 
 All of which is freeware, readily available for anyone who can sit through the setup.
 
-See [the installation guide](https://github.com/HnZGaming/TorchMonitor/wiki/Installation) to get started. Shoot message to [our Discord](https://discord.gg/AaqdbWa3AP) if you need help.
+See [the installation guide](https://github.com/HnZGaming/TorchMonitor/wiki/Installation) to get started. Shoot message to [our Discord](https://discord.gg/AaqdbWa3AP) if you'd like to discuss further.
 
 # Contribution
 
