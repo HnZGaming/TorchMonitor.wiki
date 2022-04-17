@@ -4,6 +4,10 @@ Torch Monitor makes use of several OSS projects as a framework:
 
 ![](https://user-images.githubusercontent.com/5270319/163676489-113bf21c-efa8-4354-956c-dd466787170d.png)
 
+# Cloud
+
+We run a free "feature preview" version of Torch Monitor. For details see [Cloud](https://github.com/HnZGaming/TorchMonitor/wiki/Installation-(Cloud)).
+
 # Community Guide
 
 Our community has cooked up this document as a thorough installation guide:
