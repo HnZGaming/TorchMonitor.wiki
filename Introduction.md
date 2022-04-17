@@ -1,6 +1,6 @@
 # Why you need Torch Monitor
 
-Space Engineers is a complicated & poorly optimized piece of software. All the innocence can ruin everyone's experience and Keen doesn't care. It's critical to monitor the server health all times and you need Torch Monitor for that, because the web-based dashboard will show you exactly what's choking the server every given moment:
+Space Engineers is a complicated & poorly optimized piece of software. Spontaneous events can ruin everyone's experience and you'll hardly notice it when you're offline. It's critical to monitor/record the server health and Torch Monitor can help you on that, because the web-based dashboard will show you exactly what's choking the server every given moment:
 
 * Server ping
 * RAM usage
@@ -14,6 +14,14 @@ Space Engineers is a "competitive" game in a sense that the vanilla game is just
 * Total playtime of all players
 * Countries/states of connected players (requires 3rd-party API authentication)
 * and more
+
+# When should I consider installing Torch Monitor?
+
+We generally recommend Torch Monitor for servers with 10+ online players. Being able to back-trace player activity relative to the server performance is an integral part of administration/moderation of a well-populated gaming server. For smaller servers the benefit may seem less important.
+
+# Does Torch Monitor make negative impact on the live server's performance?
+
+Yes. You'll notice about 5-7% decline in the overall server performance due to running Profiler near-constantly. However many/most of top servers consider that it costs less than without.
 
 # How to get Torch Monitor
 
