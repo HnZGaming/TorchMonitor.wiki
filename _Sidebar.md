@@ -1,6 +1,7 @@
 # Home
 
-* [Introduction](https://github.com/HnZGaming/TorchMonitor/wiki)
+* [Gallery](https://github.com/HnZGaming/TorchMonitor/wiki)
+* [Introduction](https://github.com/HnZGaming/TorchMonitor/wiki/Introduction)
 
 # Installation
 
