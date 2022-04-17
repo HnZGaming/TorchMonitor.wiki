@@ -17,7 +17,7 @@ Space Engineers is a "competitive" game in a sense that the vanilla game is just
 
 # When should I consider installing Torch Monitor?
 
-We generally recommend Torch Monitor for servers with 10+ online players. Being able to back-trace player activity relative to the server performance is an integral part of moderating a well-populated server in Space Engineers. For smaller servers the benefit may seem less important.
+We generally recommend Torch Monitor for servers with 10+ online players. Being able to trace back player activities relative to the server performance comes in very handy when you have to moderate a well-populated server. For smaller servers the benefit may seem less important.
 
 # Does Torch Monitor make negative impact on the live server's performance?
 
