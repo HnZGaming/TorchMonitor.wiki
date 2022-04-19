@@ -5,3 +5,7 @@ Grafana allows "unauthenticated" users to sign in anonymously in a guest organiz
 # Set up alerts
 
 Grafana allows you to make alert go off whenever some measurement exceeds some threshold.
+
+# Optimizing Server Performance
+
+https://torchapi.com/wiki/index.php/Plugins/Profiler
