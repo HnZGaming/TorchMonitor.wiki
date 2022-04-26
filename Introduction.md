@@ -1,6 +1,6 @@
 # Why you need Torch Monitor
 
-Space Engineers is a poorly optimized piece of software. Random events can choke the performance & ruin everyone's experience when you're offline. It's critical to monitor/record the server health and Torch Monitor can help you on that, because the web-based dashboard will show you exactly what's choking the server every given moment:
+Space Engineers is a poorly optimized piece of software. Random events can choke the performance & ruin everyone's experience when you're offline. Torch Monitor can help you on that. The web dashboard will show you exactly what's choking/chocked the performance at any given time:
 
 * Server ping
 * RAM usage
