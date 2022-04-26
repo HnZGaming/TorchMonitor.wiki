@@ -8,7 +8,7 @@ Space Engineers is a poorly optimized game for multiplayer experience. Random ev
 * Profiling of Havok physics
 * and more
 
-Space Engineers is a "sandbox" game and it takes months to differentiate your service from the others. Torch Monitor can help you on that. The time-series database can hold onto your data for years and help you analyze the server population & growth:
+Space Engineers is a "sandbox" game and it takes months to differentiate your service from the others (if not years!) Torch Monitor can help you on that. The time-series database can hold onto your data forever and help you analyze the server population & growth by SQL-like queries:
 
 * Number of online players (per faction)
 * Total playtime of all players
