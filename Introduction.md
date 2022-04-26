@@ -17,7 +17,7 @@ Space Engineers is a "sandbox" game and it takes months to differentiate your se
 
 # When should I consider installing Torch Monitor?
 
-You'll definitely benefit from Torch Monitor with 10+ online players and upward.
+You'll definitely benefit from Torch Monitor with 10+ online players and upward. For less-populated servers, the profiler plugin can suffice.
 
 # Does Torch Monitor make negative impact on the live server's performance?
 
