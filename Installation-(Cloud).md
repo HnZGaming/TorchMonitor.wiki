@@ -28,8 +28,8 @@ Sign in & watch the dashboard via links that you've received from the cloud admi
 
 # Configure guest access
 
-Guests can watch your dashboards via `guest-grafana.torchmonitor.net` to the same path.
-To prevent a guest access to your dashboard, remove the view permission in the dashboard settings.
+Your players can watch the dashboard with the "read only" permission.
+You will receive the special URL for it when you sign up.
 For more information see:
 
 https://grafana.com/docs/grafana/latest/permissions/dashboard_folder_permissions/
