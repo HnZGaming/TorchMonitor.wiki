@@ -28,7 +28,7 @@ If we ever get to create a Docker image we'll share that here. Otherwise please 
 
 # Import sample Grafana dashboard
 
-Get JSON models from the sample dashboard linked at #external-link channel on Discord.
+Get JSON models from the sample dashboard linked in the gallery page.
 
 # Tooltips
 
