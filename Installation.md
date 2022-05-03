@@ -6,7 +6,7 @@ Torch Monitor makes use of several OSS projects as a framework:
 
 # Cloud
 
-We run a free "feature preview" version of Torch Monitor on our own EC2 instance. If you're new to all the database stuff, just let us do that for you. For details see [Cloud](https://github.com/HnZGaming/TorchMonitor/wiki/Installation-(Cloud)).
+We run a free "feature preview" version of Torch Monitor on our own EC2 instance. You'll get to set up the whole suite in a matter of minutes. If you're new to all the database stuff, just let us do that for you. For details see [Cloud](https://github.com/HnZGaming/TorchMonitor/wiki/Installation-(Cloud)).
 
 # Community Guide
 
