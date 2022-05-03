@@ -10,10 +10,9 @@ We run a free "feature preview" version of Torch Monitor on our own EC2 instance
 
 # Community Guide
 
-Our community has cooked up this document as a thorough installation guide:
+Our community has cooked up a step-by-step installation guide on Google Docs for those who want to take the challenge. Note that the document is partially deprecated/obsolete:
 https://docs.google.com/document/d/1U4H3BWdPg9kjEfuI8yzML4YEMYNbEAPv1QopeI8Ljsw/edit?usp=sharing
 
-Note there's a chance that this document is partially deprecated/obsolete; official installation guides linked below would be recommended
 
 # InfluxDB + Grafana
 
