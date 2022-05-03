@@ -19,7 +19,7 @@ https://docs.google.com/document/d/1U4H3BWdPg9kjEfuI8yzML4YEMYNbEAPv1QopeI8Ljsw/
 If we ever get to create a Docker image we'll share that here. Otherwise please go ahead and set everything up by yourself following the official instruction of each tool. They're actually basic and simple for those who have DevOps background (but otherwise, consider the cloud setup):
 
 * [InfluxDB](https://docs.influxdata.com/influxdb/v2.2/install) -- NOTE install v2.0 or above.
-* [Grafana](https://grafana.com/docs/grafana/latest/installation) -- NOTE Enterprise version is best for 99% cases & it's free.
+* [Grafana](https://grafana.com/docs/grafana/latest/installation) -- NOTE Enterprise version is best for 99% cases & it's free (despite the name).
 * [InfluxDB + Grafana](https://grafana.com/docs/grafana/latest/getting-started/getting-started-influxdb/)
 
 # Torch Plugins
