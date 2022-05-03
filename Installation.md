@@ -32,8 +32,8 @@ Get JSON models from the sample dashboard linked in the gallery page.
 
 # Tooltips
 
-InfluxDB and Grafana are have a rich set of features that we can take advantage of. See **Tooltips** in the right hand side menu.
+See **Tooltips** in the right hand side menu.
 
 # Questions & Feedback
 
-In any event feel free to reach out to the community on Discord.
+Feel free to reach out to the community on Discord.
