@@ -6,7 +6,7 @@ The whole right hand column will be taken care of on the cloud:
 
 ![](https://user-images.githubusercontent.com/5270319/163439665-be0cd71a-0213-4489-9ecf-ea417e3ecce4.png)
 
-Service is free (supported by donation) but limited in features. Cloud is intended for "feature preview" and it's expected that you will eventually let it go and set up your own, to take full advantage of the OSS framework. 
+Service is free (supported by donation) but limited in features. Cloud is intended for "feature preview" and you will eventually let it go and set up your own, to take full advantage of the OSS framework. 
 
 Limitation of the cloud:
 
