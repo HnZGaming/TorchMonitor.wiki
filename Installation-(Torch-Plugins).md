@@ -57,6 +57,10 @@ You might have wrong Host URL or Organization ID in the plugin config.
 
 You might have wrong auth credentials in the plugin config.
 
+### Frequent errors on player-based measurements
+
+Animals (wolves, spiders, etc) can cause issues because they don't have the "player name". 
+
 # Questions & Feedbacks
 
 Ping someone at #torch-monitor channel on Discord.
