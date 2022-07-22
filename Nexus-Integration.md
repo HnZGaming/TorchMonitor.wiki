@@ -6,6 +6,6 @@ To set up multiple data sources, just follow the normal procedure as written in 
 
 - “Mix” multiple server data into a single dashboard
 - Use “variables” to switch between different server data on a single dashboard 
-— Duplicate the dashboard and assign the new server data
+- Duplicate the dashboard and assign the new server data
 
 Variables can be a bit complicated (see docs) but you can bookmark different sets on your web browser because the URL query will store the variable data. That way you can switch between different server data with a single click.
