@@ -8,6 +8,7 @@
 * [Introduction](https://github.com/HnZGaming/TorchMonitor/wiki/Installation)
 * [Torch Plugins](https://github.com/HnZGaming/TorchMonitor/wiki/Installation-(Torch-Plugins))
 * [Cloud](https://github.com/HnZGaming/TorchMonitor/wiki/Installation-(Cloud))
+* [Nexus Integration](https://github.com/HnZGaming/TorchMonitor/wiki/Nexus-Integration)
 
 # Tooltips
 
