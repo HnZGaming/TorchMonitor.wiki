@@ -1,35 +1,34 @@
 # Why you need Torch Monitor
 
-Space Engineers is a poorly optimized game for multiplayer experience. Random events can choke the server performance when every moderator is offline. Torch Monitor can help you on that. The web dashboard will show you exactly what's choking/chocked the performance at any given time:
+The game is a poorly optimized & gives you zero clues when shit happens while you’re offline. Torch Monitor will record & show you exactly what's choking or has chocked the server:
 
-* Server ping
-* RAM usage
+* Network ping
 * Profiling of each faction, player, grid, block
 * Profiling of Havok physics
 * and more
 
-Space Engineers is a "sandbox" game and it takes months to differentiate your service from the others (if not years!) Torch Monitor can help you on that. The time-series database can hold onto your data forever and help you analyze the server population & growth by SQL-like queries:
+Torch Monitor will also help you analyze the server population & growth:
 
 * Number of online players (per faction)
 * Total playtime of all players
 * Countries/states of connected players (requires 3rd-party API authentication)
 * and more
 
+You’ll find it hard to live without Torch Monitor.
+
 # When should I consider installing Torch Monitor?
 
-You'll definitely benefit from Torch Monitor with 10+ online players and upward. For less-populated servers, the profiler plugin can suffice.
+Depends on the server population. 10+ active players — Torch Monitor will be very useful. Otherwise not much.
 
 # Does Torch Monitor make negative impact on the live server's performance?
 
-Yes. You'll notice about 5-7% decline in the overall server performance due to running Profiler near-constantly. However many of top servers consider that it's better than without.
+Yes. 5-7% decline in the overall server performance due to running Profiler constantly. However many admins consider that it's better than without.
 
-# How to get Torch Monitor
+# How to use Torch Monitor
 
-Torch Monitor makes use of several OSS projects as a framework:
+Torch Monitor is a free-ware consisting of a couple OSS:
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/5270319/163439665-be0cd71a-0213-4489-9ecf-ea417e3ecce4.png)
-
-All of which are free.
 
 See [the installation guide](https://github.com/HnZGaming/TorchMonitor/wiki/Installation) to get started. Shoot message to [our Discord](https://discord.gg/AaqdbWa3AP) if you'd like to discuss further.
 
