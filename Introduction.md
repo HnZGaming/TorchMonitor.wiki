@@ -14,7 +14,7 @@ Torch Monitor will also help you analyze the server population & growth:
 * Countries/states of connected players (requires 3rd-party API authentication)
 * and more
 
-You’ll find it hard to live without Torch Monitor.
+Truly the tool you need.
 
 # When should I consider installing Torch Monitor?
 
