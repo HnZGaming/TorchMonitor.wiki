@@ -22,7 +22,7 @@ Depends on the server population. 10+ active players — Torch Monitor will be v
 
 # Does Torch Monitor make negative impact on the live server's performance?
 
-Yes. 5-7% decline in the overall server performance due to running Profiler constantly. However many admins consider that it's better than without.
+Yes. 5-7% decline in the overall server performance due to running Profiler constantly. That said, many of top servers consider that it's worth it.
 
 # How to use Torch Monitor
 
