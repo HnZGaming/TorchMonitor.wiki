@@ -4,4 +4,4 @@
 ![image](https://user-images.githubusercontent.com/5270319/163680783-8e3e8dcf-19dd-4dba-b974-11964fe8e96e.png)
 ![image](https://user-images.githubusercontent.com/5270319/163682335-e5788b93-727e-47f0-aedc-6e1b86e16a33.png)
 
->> [READ INTRODUCTION HERE](https://github.com/HnZGaming/TorchMonitor/wiki/Introduction)
+\>\>\> [READ INTRODUCTION HERE](https://github.com/HnZGaming/TorchMonitor/wiki/Introduction)
