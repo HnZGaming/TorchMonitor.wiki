@@ -30,6 +30,10 @@ Torch Monitor is a free-ware consisting of a couple OSS:
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/5270319/163439665-be0cd71a-0213-4489-9ecf-ea417e3ecce4.png)
 
+* `Torch Monitor` and `InfluxDB Connector` are Torch plugins that you install in your Torch instance.
+* InfluxDB is [a time-series database](https://www.influxdata.com/) that you host as a separate service in your server, collecting data from your Torch instance via the connector plugin.
+* Grafana is [a web UI for data visualization](https://grafana.com/) that you also host as a separate service in your server. You hook it up to your InfluxDB instance so as to visualize the data coming from your Torch instance.
+
 See [the installation guide](https://github.com/HnZGaming/TorchMonitor/wiki/Installation) to get started. Shoot message to [our Discord](https://discord.gg/AaqdbWa3AP) if you'd like to discuss further.
 
 # Contribution
