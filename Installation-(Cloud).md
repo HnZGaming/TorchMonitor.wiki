@@ -1,3 +1,7 @@
+# Discontinued
+
+Cloud service has been discontinued; please host your own.
+
 # Abstract
 
 "Cloud" refers to @ryo's EC2 instance that's hosting all the backend runtimes (InfluxDB & Grafana) with security and authentication in place, so that you can get started with Torch Monitor fast and easy.
