@@ -41,8 +41,9 @@ Config file will be automatically created when the server first runs. If you wan
 </TorchInfluxDbConfig>
 ```
 
-All measurements are disabled at first. 
+All measurements are disabled at first. Enable what you need, as following:
 
+![Screenshot 2024-01-09 100134](https://github.com/HnZGaming/TorchMonitor/assets/5270319/b754f091-a207-481b-8d58-f3cea974fd48)
 
 Configure other plugins per your need or leave them as is.
 
