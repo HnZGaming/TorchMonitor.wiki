@@ -9,4 +9,4 @@
 
 [>>> See the sample LIVE dashboard <<<](http://15.235.160.97:3000/d/dfgvjid/overall-monitor?from=now-1h&to=now&orgId=1&refresh=1m)
 
-\>\>\> [READ INTRODUCTION HERE](https://github.com/HnZGaming/TorchMonitor/wiki/Introduction)
+[\>\>\> READ INTRODUCTION HERE \<\<\<](https://github.com/HnZGaming/TorchMonitor/wiki/Introduction)
