@@ -18,14 +18,11 @@ Torch Monitor will also help you analyze the server population & growth:
 * Countries/states of connected players (requires 3rd-party API authentication)
 * and more
 
-
-# When should I consider installing Torch Monitor?
-
-Depends on the server population. 10+ active players — Torch Monitor will be very useful. Otherwise not much.
-
 # Does Torch Monitor make negative impact on the live server's performance?
 
-Yes. 5-7% decline in the overall server performance due to running Profiler constantly. That said, many of top servers consider that it's worth it.
+Yes it does, but many server owners think it's worthwhile. 
+
+TorchMonitor induces 5-7% decline in the overall server performance, due to running Profiler constantly. That said, you will get to find and eliminate most other causes of server lags.
 
 # How to use Torch Monitor
 
