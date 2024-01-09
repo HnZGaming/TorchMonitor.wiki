@@ -41,7 +41,10 @@ Config file will be automatically created when the server first runs. If you wan
 </TorchInfluxDbConfig>
 ```
 
-Configure other plugins per your need or leave them as-is.
+All measurements are disabled at first. 
+
+
+Configure other plugins per your need or leave them as is.
 
 # Common Issues
 
