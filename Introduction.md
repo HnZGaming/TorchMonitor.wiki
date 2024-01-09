@@ -1,3 +1,5 @@
+TorchMonitor is a plugin for performance monitoring.
+
 # Why you need Torch Monitor
 
 The game is a poorly optimized & gives you zero clues when shit happens while you’re offline. Torch Monitor will record & show you exactly what's choking or has chocked the server:
