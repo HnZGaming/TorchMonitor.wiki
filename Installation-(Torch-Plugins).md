@@ -26,7 +26,7 @@ enter following credentials that you've received from the cloud admin:
 
 You do NOT need to restart Torch to apply these changes.
 
-If your server is not running, you can save following config as `Instance/TorchInfluxDbPlugin.cfg`:
+Config file will be automatically created when the server first runs. If you want to set up the plugin before the first boot, save following text in `Instance/TorchInfluxDbPlugin.cfg`:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
