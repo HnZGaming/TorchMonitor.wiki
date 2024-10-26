@@ -4,7 +4,7 @@ TorchMonitor is a plugin for performance monitoring.
 
 If your server has 10+ active players and you're looking to grow the community, TorchMonitor is very much the necessity. 
 
-The game is a poorly optimized & gives you zero clues when shit happens while you’re offline. Torch Monitor will record & show you exactly what's choking the server:
+The game is poorly optimized & gives you almost no clues when things turn south. Torch Monitor will record & show you exactly what's choking the server:
 
 * Network ping
 * Profiling of each faction, player, grid, block
@@ -20,13 +20,13 @@ Torch Monitor will also help you analyze the server population & growth:
 
 # Does Torch Monitor make negative impact on the live server's performance?
 
-Yes it does, but many server owners think it's worthwhile. 
+Yes it does. TorchMonitor induces 5-7% decline in the overall server performance, due to running Profiler constantly. 
 
-TorchMonitor induces 5-7% decline in the overall server performance, due to running Profiler constantly. That said, you will get to find and eliminate most other causes of server lags.
+That said, you will get to find and eliminate most other causes of server lags. Many top server owners think it's worthwhile. 
 
 # How to use Torch Monitor
 
-Torch Monitor is a free-ware consisting of a couple OSS:
+Torch Monitor is a freeware consisting of a couple freeware OSS:
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/5270319/163439665-be0cd71a-0213-4489-9ecf-ea417e3ecce4.png)
 
