@@ -1,4 +1,4 @@
-[>>> See the sample LIVE dashboard](https://hnz.ngrok.app/public-dashboards/863da0b6ef5c4ba99f610736315815b2?orgId=1)
+[>>> See the sample LIVE dashboard](https://hnz.ddnsfree.com/grafana/public-dashboards/df3e989b18d44becb5eb2df12c98924d)
 
 [>>> READ INTRODUCTION HERE](https://github.com/HnZGaming/TorchMonitor/wiki/Introduction)
 
@@ -7,6 +7,6 @@
 ![image](https://user-images.githubusercontent.com/5270319/163680783-8e3e8dcf-19dd-4dba-b974-11964fe8e96e.png)
 ![image](https://user-images.githubusercontent.com/5270319/163682335-e5788b93-727e-47f0-aedc-6e1b86e16a33.png)
 
-[>>> See the sample LIVE dashboard](https://hnz.ngrok.app/public-dashboards/863da0b6ef5c4ba99f610736315815b2?orgId=1)
+[>>> See the sample LIVE dashboard](https://hnz.ddnsfree.com/grafana/public-dashboards/df3e989b18d44becb5eb2df12c98924d)
 
 [>>> READ INTRODUCTION HERE](https://github.com/HnZGaming/TorchMonitor/wiki/Introduction)
