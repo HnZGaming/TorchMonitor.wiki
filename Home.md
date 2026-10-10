@@ -1,4 +1,4 @@
-[>>> See the sample LIVE dashboard](https://hnz.ddnsfree.com/grafana/public-dashboards/df3e989b18d44becb5eb2df12c98924d)
+[>>> See the sample LIVE dashboard](http://hnz.ddnsfree.com:3000/public-dashboards/ddb5c8bbf8784be389196302e361efab)
 
 [>>> READ INTRODUCTION HERE](https://github.com/HnZGaming/TorchMonitor/wiki/Introduction)
 
